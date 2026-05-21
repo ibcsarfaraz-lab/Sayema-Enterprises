@@ -1,0 +1,22 @@
+{
+  "short_name": "Sayema CSC",
+  "name": "Sayema Enterprises CSC Portal",
+  "description": "Government Service Digital Gateway / सायमा एंटरप्राइजेज",
+  "start_url": "/",
+  "background_color": "#0f172a",
+  "theme_color": "#be123c",
+  "display": "standalone",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/color/192/services.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://img.icons8.com/color/512/services.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}

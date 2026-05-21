@@ -1,0 +1,6 @@
+{
+  "name": "Sayema Enterprises",
+  "description": "Government Service Digital Gateway / सायमा एंटरप्राइजेज",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
